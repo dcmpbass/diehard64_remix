@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Die Hard 64",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "diehard64_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA"
+  },
+  "notes": "Matching progress is 86.29% bytes · 1,987/2,070 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
